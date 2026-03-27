@@ -29,8 +29,8 @@ export default function App() {
       <WaterEffect />
       
       <main>
-        <Hero 
-          title="The Art of Master Plumbing"
+        <Hero
+          title="rrr"
           subtitle="Bespoke water solutions for the world's most distinguished residences. Where engineering meets elegance."
         />
         
